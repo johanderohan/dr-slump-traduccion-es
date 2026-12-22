@@ -7,7 +7,7 @@ Ficha del proyecto, capturas y más traducciones al castellano en **[Parches en 
 Traducción al **español de España**, realizada desde el japonés, de
 *Dr. Slump* para **PlayStation**, edición **SLPS-01934**.
 
-Se distribuye únicamente un **parche XDELTA**. Necesitas tu propia copia del
+La traducción se distribuye como un **parche XDELTA**. Necesitas tu propia copia del
 juego japonés, con sus dos pistas BIN y su archivo CUE.
 
 ## Estado
@@ -60,6 +60,12 @@ en consola física. No se ha realizado una auditoría auditiva completa ni una
 comprobación física de la vibración. Los nombres internos de la partida en la
 tarjeta de memoria conservan el formato japonés que usa el juego para leer el
 capítulo; el listado dentro del juego aparece en castellano.
+
+## Diseños de los años 80 · Opcional
+
+El conversor Classic 1.0 combina esta traducción con los modelos y retratos de Arale y Gatchan del [parche de Hilltop](https://www.patreon.com/hilltopworks/posts/dr-slump-version-51073331). Requiere Python 3.10 o posterior. Aplica cada parche a una copia distinta de la pista 1 japonesa. Usa la variante English+ClassicPatch de Hilltop. Sigue LEEME.txt para reunir los dos BIN resultantes y la pista 2 de audio. El conversor genera otra carpeta con un CUE nuevo.
+
+[Dr.Slump.Classic.v1.0.zip](https://github.com/johanderohan/dr-slump-traduccion-es/releases/download/v1.3/Dr.Slump.Classic.v1.0.zip)
 
 ## Cómo aplicar el parche
 
